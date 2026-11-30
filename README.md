@@ -60,11 +60,11 @@ ERA5 / ERA5-Land (Copernicus CDS) · CHIRPS (UCSB) · PRISM (US) · Daymet (NASA
 
 ## References
 
-- Cannon, A. J., Sobie, S. R., & Murdock, T. Q. (2015). Bias correction of GCM precipitation by quantile mapping: How well do methods preserve changes in quantiles and extremes? *Journal of Climate*, 28(17), 6938–6959. https://doi.org/10.1175/JCLI-D-14-00754.1
-- Stoffelen, A. (1998). Toward the true near-surface wind speed: Error modeling and calibration using triple collocation. *Journal of Geophysical Research: Oceans*, 103(C4), 7755–7766. https://doi.org/10.1029/97JC03180
-- McColl, K. A., Vogelzang, J., Konings, A. G., Entekhabi, D., Piles, M., & Stoffelen, A. (2014). Extended triple collocation: Estimating errors and correlation coefficients with respect to an unknown target. *Geophysical Research Letters*, 41(17), 6229–6236. https://doi.org/10.1002/2014GL061322
-- Alexandersson, H. (1986). A homogeneity test applied to precipitation data. *Journal of Climatology*, 6(6), 661–675. https://doi.org/10.1002/joc.3370060607
-- Funk, C., et al. (2015). The climate hazards infrared precipitation with stations—a new environmental record for monitoring extremes. *Scientific Data*, 2, 150066. https://doi.org/10.1038/sdata.2015.66
+- Cannon, A. J., Sobie, S. R., & Murdock, T. Q. (2015). Bias correction of GCM precipitation by quantile mapping: How well do methods preserve changes in quantiles and extremes? *Journal of Climate*, 28(17), 6938–6959. https://doi.org/10.1175/JCLI-D-14-00754.1 — *Why here:* The quantile mapping and quantile delta mapping methods implemented in `bias.py`.
+- Stoffelen, A. (1998). Toward the true near-surface wind speed: Error modeling and calibration using triple collocation. *Journal of Geophysical Research: Oceans*, 103(C4), 7755–7766. https://doi.org/10.1029/97JC03180 — *Why here:* Original triple-collocation error model, used in `merge.py` to estimate each product's error without ground truth.
+- McColl, K. A., Vogelzang, J., Konings, A. G., Entekhabi, D., Piles, M., & Stoffelen, A. (2014). Extended triple collocation: Estimating errors and correlation coefficients with respect to an unknown target. *Geophysical Research Letters*, 41(17), 6229–6236. https://doi.org/10.1002/2014GL061322 — *Why here:* Extended triple collocation; gives the correlation-with-truth estimates used to weight products.
+- Alexandersson, H. (1986). A homogeneity test applied to precipitation data. *Journal of Climatology*, 6(6), 661–675. https://doi.org/10.1002/joc.3370060607 — *Why here:* The Standard Normal Homogeneity Test (SNHT) in `qc.py` for detecting station breakpoints.
+- Funk, C., et al. (2015). The climate hazards infrared precipitation with stations—a new environmental record for monitoring extremes. *Scientific Data*, 2, 150066. https://doi.org/10.1038/sdata.2015.66 — *Why here:* Describes CHIRPS, one of the precipitation products `download.py` can fetch and merge.
 
 ## Citation and license
 
