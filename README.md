@@ -2,7 +2,7 @@
 
 **Download, quality-control, regrid, bias-correct and merge multiple climate datasets (reanalysis, satellite, gridded-station) into one product that is more accurate and more consistent than any single input, with validation methods that work even without ground truth.**
 
-![CI](https://github.com/micvittorio-unh/climate-data-fusion/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/mvittorio-dev/climate-data-fusion/actions/workflows/ci.yml/badge.svg)
 ![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)
 
 ![demo](docs/figures/climate_fusion.png)
@@ -71,4 +71,4 @@ ERA5 / ERA5-Land (Copernicus CDS) · CHIRPS (UCSB) · PRISM (US) · Daymet (NASA
 See [`CITATION.cff`](CITATION.cff). MIT-licensed.
 
 ---
-Developed by **Michele Vittorio**, Center for Analytics, University of New Haven.
+Developed by **Michele Vittorio**.

@@ -28,7 +28,7 @@ geo = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/micvittorio-unh/climate-data-fusion"
+Homepage = "https://github.com/mvittorio-dev/climate-data-fusion"
 
 [tool.setuptools.packages.find]
 where = ["src"]
