@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "climate-data-fusion"
 version = "0.1.0"
-description = "Download, regrid, bias-correct and merge multiple climate datasets (ERA5, CHIRPS, PRISM, station data) into a single consistent, quality-controlled product"
+description = "Download, quality-check, regrid, bias-correct and merge climate datasets (ERA5, CHIRPS, stations), with triple collocation to estimate errors without ground truth"
 readme = "README.md"
 license = {text = "MIT"}
 authors = [{name = "Michele Vittorio"}]
