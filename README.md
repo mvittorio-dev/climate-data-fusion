@@ -95,7 +95,7 @@ The writers are in `climfuse.geoout` (`write_geotiff`, `write_vector`, `polygons
   Extended triple collocation; gives the correlation-with-truth estimates used to weight products.
 - Alexandersson, H. (1986). A homogeneity test applied to precipitation data. *Journal of Climatology*, 6(6), 661–675. https://doi.org/10.1002/joc.3370060607
   The Standard Normal Homogeneity Test (SNHT) in `qc.py` for detecting station breakpoints.
-- Funk, C., et al. (2015). The climate hazards infrared precipitation with stations—a new environmental record for monitoring extremes. *Scientific Data*, 2, 150066. https://doi.org/10.1038/sdata.2015.66
+- Funk, C., et al. (2015). The climate hazards infrared precipitation with stations—a new environmental record for monitoring extremes. *Scientific Data*, 2(1), 150066. https://doi.org/10.1038/sdata.2015.66
   Describes CHIRPS, one of the precipitation products `download.py` can fetch and merge.
 
 ## Citation and license
