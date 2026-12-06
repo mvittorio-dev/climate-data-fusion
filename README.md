@@ -58,6 +58,33 @@ merged, weights = inverse_variance_merge([era5_bc, chirps_bc, station_bc], tc["e
 
 ERA5 / ERA5-Land (Copernicus CDS), CHIRPS (UCSB), PRISM (US), Daymet (NASA ORNL), GPM IMERG, E-OBS (Europe), GHCN-Daily stations (NOAA)
 
+## Maps and GIS files
+
+`python examples/gis_outputs.py` writes the results as standard GIS files and draws the map below. Copies are in [`docs/sample_outputs/`](docs/sample_outputs/) (synthetic temperature fields on the demo's latitude/longitude grid, EPSG:4326).
+
+![map](docs/figures/fusion_map.png)
+
+| File | Contents |
+|---|---|
+| [`merged_daily.tif`](docs/sample_outputs/merged_daily.tif) | one band per day of the merged product (°C); band names are day numbers |
+| [`merged_mean.tif`](docs/sample_outputs/merged_mean.tif) | bands: merged_mean, truth_mean, rmse_merged, rmse_product_a |
+| [`stations.gpkg`](docs/sample_outputs/stations.gpkg) | station points with elevation and the RMSE of each product at the station |
+
+The GeoTIFFs are tiled and compressed, with overviews and named bands. GeoPackages can hold several layers. Both open directly in ArcGIS Pro (Add Data, or drag into the map), QGIS (Layer > Add Layer, or drag and drop) and GeoLibre, and in Python:
+
+```python
+import rasterio
+with rasterio.open("docs/sample_outputs/merged_mean.tif") as src:
+    print(src.crs, src.descriptions)
+    band1 = src.read(1)
+
+import geopandas as gpd
+print(gpd.list_layers("docs/sample_outputs/stations.gpkg"))
+gdf = gpd.read_file("docs/sample_outputs/stations.gpkg")
+```
+
+The writers are in `climfuse.geoout` (`write_geotiff`, `write_vector`, `polygons_from_labels`), so you can produce the same outputs from your own data. They need `pip install ".[gis]"` (rasterio, geopandas, pyarrow).
+
 ## References
 
 - Cannon, A. J., Sobie, S. R., & Murdock, T. Q. (2015). Bias correction of GCM precipitation by quantile mapping: How well do methods preserve changes in quantiles and extremes? *Journal of Climate*, 28(17), 6938–6959. https://doi.org/10.1175/JCLI-D-14-00754.1
