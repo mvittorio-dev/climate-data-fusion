@@ -85,6 +85,10 @@ gdf = gpd.read_file("docs/sample_outputs/stations.gpkg")
 
 The writers are in `climfuse.geoout` (`write_geotiff`, `write_vector`, `polygons_from_labels`), so you can produce the same outputs from your own data. They need `pip install ".[gis]"` (rasterio, geopandas, pyarrow).
 
+## Learning with this repo
+
+If you are studying climate data, this repo doubles as a course module: quantile mapping and why the mean is not enough, fusing products with different resolutions, and triple collocation when there is no ground truth. The questions and exercises are in [LEARNING.md](LEARNING.md), with answer sketches you can open after trying them. Corrections and better answers are welcome.
+
 ## References
 
 - Cannon, A. J., Sobie, S. R., & Murdock, T. Q. (2015). Bias correction of GCM precipitation by quantile mapping: How well do methods preserve changes in quantiles and extremes? *Journal of Climate*, 28(17), 6938–6959. https://doi.org/10.1175/JCLI-D-14-00754.1
